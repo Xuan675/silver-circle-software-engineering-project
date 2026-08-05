@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Silver Circle</string>
+    <string name="web_client">309882209791-r62aruuq2fbegu6fled95n47k00cbcub.apps.googleusercontent.com</string>
+    <string name="map_api">AIzaSyBDxPjAekG2MpIy_qEkNawf1r_IcQjmZw0</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>

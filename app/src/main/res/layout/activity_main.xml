@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#C7FFFD"
+    tools:context=".View.MainActivity">
+
+
+    <TextView
+        android:id="@+id/txt_Login"
+        android:layout_width="297dp"
+        android:layout_height="75dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginStart="25dp"
+        android:layout_marginTop="220dp"
+        android:layout_marginEnd="25dp"
+        android:gravity="center"
+        android:text="Welcome to Silver Circle!"
+        android:textColor="@color/black"
+        android:textSize="30dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txt_des"
+        android:layout_width="297dp"
+        android:layout_height="75dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginStart="25dp"
+        android:layout_marginTop="270dp"
+        android:layout_marginEnd="25dp"
+        android:gravity="center"
+        android:text="Please login to continue!"
+        android:textColor="#808080"
+        android:textSize="20dp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/btn_Login"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/edittxt_Password"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="40dp"
+        android:background="@drawable/blue_button"
+        android:minWidth="200dp"
+        android:text="Login"
+        android:textColor="#ffffff"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/edittxt_Username"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="50dp"
+        android:layout_marginTop="400dp"
+        android:layout_marginRight="50dp"
+        android:background="@drawable/bg_round"
+        android:hint="  Enter Your Email"
+        android:minHeight="50dp"
+        android:paddingStart="15dp" />
+
+    <EditText
+        android:id="@+id/edittxt_Password"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/edittxt_Username"
+        android:layout_marginLeft="50dp"
+        android:layout_marginTop="40dp"
+        android:layout_marginRight="50dp"
+        android:background="@drawable/bg_round"
+        android:hint="  Enter Password"
+        android:inputType="textPassword"
+        android:minHeight="50dp"
+        android:paddingStart="15dp" />
+
+    <ImageView
+        android:id="@+id/img_viewPassword"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignBottom="@+id/edittxt_Password"
+        android:layout_marginLeft="350dp"
+        android:layout_marginBottom="8dp"
+        android:padding="5dp"
+        android:src="@drawable/password_hide" />
+
+
+    <TextView
+        android:id="@+id/txt_NoAccount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/btn_Login"
+        android:layout_alignParentEnd="true"
+        android:layout_marginLeft="85dp"
+        android:layout_marginTop="219dp"
+        android:layout_marginEnd="174dp"
+        android:text="Don't have an account?"
+        android:textColor="#000000"
+        android:textSize="20dp" />
+
+    <Button
+        android:id="@+id/btn_Register"
+        android:layout_width="wrap_content"
+        android:layout_height="25dp"
+        android:layout_below="@+id/txt_NoAccount"
+        android:layout_alignParentEnd="true"
+        android:layout_marginLeft="250dp"
+        android:layout_marginTop="-25dp"
+        android:layout_marginEnd="76dp"
+        android:background="@drawable/blue_button"
+        android:text="Register"
+        android:textColor="#FFFFFF"
+        android:textSize="10dp"
+        android:textStyle="bold" />
+
+    <!--    <Button
+        android:id="@+id/btn_resetPassword"
+        android:layout_width="wrap_content"
+        android:layout_height="25dp"
+        android:layout_alignTop="@+id/btn_Register"
+        android:layout_alignParentEnd="true"
+        android:layout_marginLeft="250dp"
+        android:layout_marginTop="-40dp"
+        android:layout_marginEnd="100dp"
+        android:background="@drawable/blue_button"
+        android:minHeight="15dp"
+        android:text="Reset"
+        android:textColor="#FFFFFF"
+        android:textSize="10dp"
+        android:textStyle="bold" />-->
+
+
+    <TextView
+        android:id="@+id/btn_resetPassword"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/btn_Glogin"
+        android:layout_alignParentEnd="true"
+        android:layout_marginLeft="60dp"
+        android:layout_marginTop="35dp"
+        android:layout_marginEnd="142dp"
+        android:contextClickable="true"
+        android:text="Forget password?"
+        android:textColor="#3F52B5"
+        android:textSize="20dp" />
+
+    <ImageView
+        android:id="@+id/img_silverCircle"
+        android:layout_width="333dp"
+        android:layout_height="164dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginStart="70dp"
+        android:layout_marginTop="50dp"
+        android:layout_marginEnd="70dp"
+        android:src="@drawable/silvercircle_icon" />
+
+    <TextView
+        android:id="@+id/txt_username"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="370dp"
+        android:paddingLeft="60dp"
+        android:text="Email:"
+        android:textColor="#000000"
+        android:textSize="20dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginStart="0dp"
+        android:layout_marginTop="461dp"
+        android:layout_marginEnd="293dp"
+        android:paddingLeft="60dp"
+        android:text="Password:"
+        android:textColor="#000000"
+        android:textSize="20dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txt_enterUsername"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="200dp"
+        android:layout_marginTop="370dp"
+        android:textColor="#ff0000"
+        android:textSize="20dp" />
+
+    <TextView
+        android:id="@+id/txt_enterPassword"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="200dp"
+        android:layout_marginTop="450dp"
+        android:textColor="#ff0000"
+        android:textSize="20dp" />
+
+    <Button
+        android:id="@+id/btn_Glogin"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/btn_Login"
+        android:layout_centerInParent="true"
+        android:layout_marginTop="25dp"
+        android:background="@drawable/rectangle_curve"
+        android:text="     Google Login" />
+
+    <ImageView
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_alignStart="@+id/btn_Glogin"
+        android:layout_alignTop="@+id/btn_Glogin"
+        android:layout_alignEnd="@+id/btn_Glogin"
+        android:layout_alignBottom="@+id/btn_Glogin"
+        android:layout_marginStart="24dp"
+        android:layout_marginLeft="150dp"
+        android:layout_marginTop="9dp"
+        android:layout_marginEnd="146dp"
+        android:layout_marginBottom="9dp"
+        android:src="@drawable/google_logo"
+        android:translationZ="10dp" />
+
+</RelativeLayout>

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".View.EventsPage">
+
+
+<!--    <ScrollView-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="match_parent"-->
+<!--        android:paddingBottom="200dp"> &lt;!&ndash; Ensures space for bottom bar &ndash;&gt;-->
+
+<!--        <LinearLayout-->
+<!--            android:id="@+id/container"-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:orientation="vertical"-->
+<!--            android:padding="16dp"/>-->
+<!--    </ScrollView>-->
+
+    <com.google.android.material.tabs.TabLayout
+        android:id="@+id/tab_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <com.google.android.material.tabs.TabItem
+            android:text="All"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+        <com.google.android.material.tabs.TabItem
+            android:text="Joined/Created"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+    </com.google.android.material.tabs.TabLayout>
+
+    <androidx.viewpager2.widget.ViewPager2
+        android:id="@+id/viewPager_event"
+        android:layout_width="match_parent"
+        android:layout_height="781dp"
+        android:layout_above="@+id/btn_newEvent"
+        android:layout_below="@+id/tab_layout"
+        android:layout_marginBottom="8dp" />
+
+    <Button
+        android:id="@+id/btn_newEvent"
+        android:layout_width="150dp"
+        android:layout_height="50dp"
+        android:layout_above="@id/nav_bar"
+        android:layout_alignParentStart="true"
+        android:layout_marginStart="60dp"
+        android:layout_marginBottom="10dp"
+        android:background="@drawable/btn_add_event"
+        android:text="+ Add Event"
+        android:textAllCaps="true"
+        android:textColor="@android:color/black" />
+
+    <Button
+        android:id="@+id/btn_map"
+        android:layout_width="150dp"
+        android:layout_height="50dp"
+        android:layout_above="@+id/nav_bar"
+        android:layout_alignParentEnd="true"
+        android:layout_marginLeft="250dp"
+        android:layout_marginEnd="60dp"
+        android:layout_marginBottom="10dp"
+        android:background="@drawable/btn_view_map"
+        android:text="View Map"
+        android:textColor="#FFFFFF"
+        android:textAllCaps="true" />
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/nav_bar"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:layout_gravity="bottom"
+        android:background="@drawable/navigation_bg"
+        app:itemIconSize="40sp"
+        app:itemIconTint="@drawable/item_active"
+        app:itemTextColor="@drawable/item_active"
+        app:itemTextAppearanceActiveBoldEnabled="false"
+        app:labelVisibilityMode="labeled"
+        app:menu="@menu/menu_item"
+        android:layout_alignParentBottom="true"/>
+
+</RelativeLayout>

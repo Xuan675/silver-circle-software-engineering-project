@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".View.NewEventPage">
+
+    <TextView
+        android:id="@+id/txt_newEvent"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:text="New Event"
+        android:textColor="#000000"
+        android:gravity="center"
+        android:textSize="40dp"/>
+
+    <TextView
+        android:id="@+id/txt_activity"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Activity"
+        android:layout_below="@+id/txt_newEvent"
+        android:textSize="30dp"
+        android:textColor="#000000"
+        android:layout_marginLeft="30dp"/>
+
+    <EditText
+        android:id="@+id/edtTxt_activity"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/txt_activity"
+        android:layout_marginLeft="30dp"
+        android:layout_marginRight="30dp"
+        android:hint="Enter activity"/>
+
+    <TextView
+        android:id="@+id/txt_location"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Location"
+        android:layout_below="@+id/edtTxt_activity"
+        android:textSize="30dp"
+        android:textColor="#000000"
+        android:layout_marginLeft="30dp"
+        android:layout_marginTop="30dp"/>
+
+
+
+    <fragment
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:id="@+id/auto_location"
+        android:name="com.google.android.libraries.places.widget.AutocompleteSupportFragment"
+        android:layout_marginLeft="30dp"
+        android:layout_marginRight="30dp"
+        android:layout_marginTop="30dp"
+        android:layout_below="@+id/txt_location"/>
+
+    <TextView
+        android:id="@+id/txt_date"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Date"
+        android:layout_below="@+id/auto_location"
+        android:textSize="30dp"
+        android:textColor="#000000"
+        android:layout_marginLeft="30dp"
+        android:layout_marginTop="30dp"/>
+
+    <EditText
+        android:id="@+id/edtTxt_date"
+        android:layout_width="50dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/txt_date"
+        android:layout_marginLeft="30dp"
+        android:layout_marginRight="30dp"
+        android:hint="DD"
+        android:inputType="number"
+        android:maxLength="2"/>
+
+    <TextView
+        android:id="@+id/txt_slash1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignLeft="@+id/edtTxt_date"
+        android:layout_alignBottom="@+id/edtTxt_date"
+        android:layout_marginLeft="55dp"
+        android:text="/"
+        android:textSize="30dp"/>
+
+    <EditText
+        android:id="@+id/edtTxt_month"
+        android:layout_width="50dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/txt_date"
+        android:layout_toRightOf="@+id/txt_slash1"
+        android:layout_marginLeft="5dp"
+        android:hint="MM"
+        android:inputType="number"
+        android:maxLength="2"/>
+
+    <TextView
+        android:id="@+id/txt_slash2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_toRightOf="@+id/edtTxt_month"
+        android:layout_alignBottom="@+id/edtTxt_date"
+        android:layout_marginLeft="5dp"
+        android:text="/"
+        android:textSize="30dp"/>
+
+    <EditText
+        android:id="@+id/edtTxt_year"
+        android:layout_width="70dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/txt_date"
+        android:layout_toRightOf="@+id/txt_slash2"
+        android:layout_marginLeft="5dp"
+        android:hint="YYYY"
+        android:inputType="number"
+        android:maxLength="4"/>
+
+
+    <TextView
+        android:id="@+id/txt_time"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Time"
+        android:layout_below="@+id/edtTxt_date"
+        android:textSize="30dp"
+        android:textColor="#000000"
+        android:layout_marginLeft="30dp"
+        android:layout_marginTop="30dp"/>
+
+    <EditText
+        android:id="@+id/edtTxt_timeHr"
+        android:layout_width="50dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/txt_time"
+        android:layout_marginLeft="30dp"
+        android:layout_marginRight="5dp"
+        android:hint="HH"
+        android:inputType="number"
+        android:maxLength="2"/>
+
+    <TextView
+        android:id="@+id/slash3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_toRightOf="@+id/edtTxt_timeHr"
+        android:layout_alignBottom="@+id/edtTxt_timeHr"
+        android:text=":"
+        android:textSize="30dp"/>
+
+    <EditText
+        android:id="@+id/edtTxt_timeMin"
+        android:layout_width="50dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/txt_time"
+        android:layout_marginLeft="5dp"
+        android:layout_marginRight="5dp"
+        android:hint="MM"
+        android:layout_toRightOf="@+id/edtTxt_timeHr"
+        android:inputType="number"
+        android:maxLength="2"/>
+
+
+    <Button
+        android:id="@+id/btn_createEvent"
+        android:layout_width="150dp"
+        android:layout_height="60dp"
+        android:layout_below="@+id/edtTxt_description"
+        android:layout_alignParentEnd="true"
+        android:layout_marginStart="49dp"
+        android:layout_marginTop="70dp"
+        android:layout_marginEnd="40dp"
+        android:layout_toEndOf="@+id/btn_cancel"
+        android:background="@drawable/btn_add_event"
+        android:text="Create Event"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/btn_cancel"
+        android:layout_width="150dp"
+        android:layout_height="60dp"
+        android:layout_below="@+id/edtTxt_description"
+        android:layout_alignParentStart="true"
+        android:layout_marginStart="40dp"
+        android:layout_marginTop="70dp"
+        android:background="@drawable/btn_cancel"
+        android:text="Cancel"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txt_description"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Description"
+        android:layout_below="@+id/edtTxt_timeHr"
+        android:textSize="30dp"
+        android:textColor="#000000"
+        android:layout_marginLeft="30dp"
+        android:layout_marginTop="30dp"/>
+
+    <EditText
+        android:id="@+id/edtTxt_description"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/txt_description"
+        android:layout_marginLeft="30dp"
+        android:layout_marginRight="30dp"
+        android:hint="Enter a Short Description" />
+
+
+
+</RelativeLayout>

@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "309882209791",
+    "firebase_url": "https://silvercircle-9d3fb-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "silvercircle-9d3fb",
+    "storage_bucket": "silvercircle-9d3fb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:309882209791:android:865d7f6dd5c6775e4113ca",
+        "android_client_info": {
+          "package_name": "com.example.silvercirlcejava10"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "309882209791-orudm3drrfusjq6lt9mbnihsus7m9jpc.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.silvercirlcejava10",
+            "certificate_hash": "03ce6b1c90119fc267e4f8c8457338b62363c740"
+          }
+        },
+        {
+          "client_id": "309882209791-r62aruuq2fbegu6fled95n47k00cbcub.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDajqwiAMEFaWNV02A7jpiQNJVIgh0bMwo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "309882209791-r62aruuq2fbegu6fled95n47k00cbcub.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
