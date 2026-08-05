@@ -1,85 +1,78 @@
 # Silver Circle
 
-Silver Circle is an Android application developed as part of the SC2006 Software Engineering course project.
+Silver Circle is an Android application developed as part of the SC2006 Software Engineering course project. It allows users to create accounts, manage their profiles, discover events, join activities, and connect with other users.
 
-The application allows users to create accounts, log in securely, manage their profiles, browse events, join activities, and connect with other users.
+The application uses an authentication system to manage user access and a database backend to store user profiles, interests, events, and other application data.
 
-## Main Features
+## Why we built it
 
-- User registration and login
-- Password reset
-- User profile management
-- Browse and view events
-- Join and create events
-- Search and filtering
-- Navigation between application screens
-- Database integration for storing user and event information
+Finding activities and meeting people with similar interests can be difficult when information is spread across different platforms.
 
-## Technologies Used
+Silver Circle brings user profiles, interests, social connections, and event discovery into one mobile application.
+
+The project demonstrates the application of software engineering practices, including requirements analysis, system design, database integration, authentication, version control, testing, and team collaboration.
+
+## What it does
+
+- Supports user registration and login.
+- Allows users to reset forgotten passwords.
+- Maintains authenticated user sessions.
+- Allows users to create and manage profiles.
+- Stores user information and application data in a database.
+- Allows users to select and update their interests.
+- Displays available events and event details.
+- Allows users to create, join, and manage events.
+- Supports friend requests and social connections.
+- Provides navigation between the main application features.
+
+## Application workflow
+
+1. A new user creates an account.
+2. The authentication service validates and registers the user.
+3. A corresponding user profile is created in the database.
+4. The authenticated user can update their profile and interests.
+5. The user can browse, create, or join events.
+6. Application data is retrieved from and updated in the database.
+7. Protected features remain accessible only to authenticated users.
+
+## My contribution
+
+My main contribution was setting up and connecting the database backend to the Android application and implementing the user authentication system.
+
+This included:
+
+- Configuring the database connection.
+- Connecting application screens to stored data.
+- Implementing user registration and login.
+- Implementing password-reset functionality.
+- Managing authenticated user sessions.
+- Linking authenticated accounts to user records in the database.
+- Testing and troubleshooting the database and authentication flows.
+
+## Tech stack
 
 - Java
 - Android Studio
 - Gradle
-- [Firebase Authentication / authentication technology used]
-- [Firebase Firestore / Realtime Database / database used]
+- [Firebase Firestore / Firebase Realtime Database / database used]
+- [Firebase Authentication / authentication service used]
 - Git and GitHub
 
-## Application Architecture
-
-The project follows a structured Android application architecture, separating:
-
-- User interface components
-- Application logic
-- Authentication
-- Database operations
-- Data models
-- Navigation
-
-## Database Integration
-
-The application is connected to a database to store and retrieve information such as:
-
-- User account details
-- User profiles
-- Events
-- Event participants
-- Friend requests
-- User interests
-
-The database integration supports operations such as:
-
-- Creating new records
-- Retrieving application data
-- Updating existing information
-- Deleting records
-- Linking users to events and other users
-
-### Database Setup
-
-To connect the application to the database:
-
-1. Create a project in **[database platform]**.
-2. Create the required database collections or tables.
-3. Configure the Android application with the database project.
-4. Add the required configuration file to the `app` directory.
-5. Enable the required database permissions.
-6. Build and run the application.
-
-Example database structure:
+## Project structure
 
 ```text
-users
-  └── userId
-      ├── name
-      ├── email
-      ├── interests
-      └── profileInformation
-
-events
-  └── eventId
-      ├── title
-      ├── description
-      ├── date
-      ├── location
-      ├── organiserId
-      └── participantsd
+silver-circle-software-engineering-project/
+├── app/
+│   └── src/
+│       ├── main/
+│       │   ├── java/            # Application logic and Android activities
+│       │   ├── res/
+│       │   │   ├── layout/      # User-interface layouts
+│       │   │   ├── drawable/    # Images and interface resources
+│       │   │   └── values/      # Strings, colours, and themes
+│       │   └── AndroidManifest.xml
+│       └── test/                 # Application tests
+├── gradle/                       # Gradle wrapper files
+├── build.gradle.kts
+├── settings.gradle.kts
+└── README.md
